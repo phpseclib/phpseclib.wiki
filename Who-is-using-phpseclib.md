@@ -1,4 +1,4 @@
-In alphabetic order:
+In alphabetical order:
 * [Contao](https://contao.org/en/extension-list/view/phpseclib.en.html) Content management system
 * [Debian](http://packages.debian.org/en/sid/php-seclib) Debian OS
 * [Drupal](https://drupal.org/project/phpseclib) Content management system
