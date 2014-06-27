@@ -1,4 +1,5 @@
 In alphabetical order:
+* [Codeception](https://github.com/Codeception/Codeception/blob/2.0/composer.json) PHP testing framework
 * [Contao](https://contao.org/en/extension-list/view/phpseclib.en.html) Content management system
 * [Debian](http://packages.debian.org/en/sid/php-seclib) Debian OS
 * [dokuwiki](https://github.com/splitbrain/dokuwiki/tree/master/inc/phpseclib) Wiki software
