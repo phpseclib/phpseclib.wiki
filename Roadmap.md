@@ -7,11 +7,11 @@ Version 2.0 is a major release providing meta features such as PSR-4 autoloading
  * Removal of PHP4 constructors
  * Removal of manual includes
 * One Class per File
-* Removal of function files
+* Refactoring of function files into classes
 * Use of class constants for actual constants (rather than defined constants)
 * Side-effect free class files
-* Removal of the `phpseclib_resolve_include_path` function (wrapping `stream_resolve_include_path`)
 * Removal of full license text from source code files
+* Removal of the `phpseclib_resolve_include_path` function (wrapping `stream_resolve_include_path`)
 
 ### phpseclib 3.0
 
