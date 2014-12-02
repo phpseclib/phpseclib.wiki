@@ -1,6 +1,4 @@
-# Roadmap
-
-## phpseclib 2.0
+### phpseclib 2.0
 
 Version 2.0 is a major release providing meta features such as PSR-4 autoloading and other infrastructure improvements.
 
@@ -12,7 +10,7 @@ Version 2.0 is a major release providing meta features such as PSR-4 autoloading
 * Side-effect free class files
 * Removal of full license text from source code files
 
-## phpseclib 3.0
+### phpseclib 3.0
 
 * Removal of defined constants with variable values
 * phpseclib.phar (#513)
