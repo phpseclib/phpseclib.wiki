@@ -13,4 +13,4 @@ Version 2.0 is a major release providing meta features such as PSR-4 autoloading
 ### phpseclib 3.0
 
 * Removal of defined constants with variable values
-* phpseclib.phar (#513)
+* phpseclib.phar
