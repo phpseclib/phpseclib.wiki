@@ -1,3 +1,7 @@
+### phpseclib 1.0
+
+Version 1.0 is a long term support (LTS) release providing PHP4 compatibility.
+
 ### phpseclib 2.0
 
 Version 2.0 is a major release providing meta features such as PSR-4 autoloading and other infrastructure improvements.
