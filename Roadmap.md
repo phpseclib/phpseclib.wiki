@@ -7,7 +7,7 @@ Version 1.0 is a long term support (LTS) release providing PHP4 compatibility.
 Version 2.0 is a major release providing meta features such as PSR-4 autoloading and other infrastructure improvements.
 
 * Minimum PHP Version 5.3.0
-* PSR-4 autoloading with namespace rooted at `\phpseclib\`
+* PSR-4 autoloading with namespace rooted at `\phpseclib\` ✓
  * Removal of PHP4 constructors ✓
  * Removal of manual includes ✓
  * One class per file ✓
