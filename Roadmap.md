@@ -1,6 +1,13 @@
-### phpseclib 1.0
+### phpseclib 4.0
 
-Version 1.0 is a long term support (LTS) release providing PHP4 compatibility.
+* Component-based Architecture
+* Multiple composer packages (e.g. BigInteger)
+
+### phpseclib 3.0
+
+* Refactoring of defined constants with variable values
+* Exceptions
+* phpseclib.phar
 
 ### phpseclib 2.0
 
@@ -17,13 +24,6 @@ Version 2.0 is a major release providing meta features such as PSR-4 autoloading
 * Removal of full license text from source code files ✓
 * Removal of the `phpseclib_resolve_include_path` function ✓
 
-### phpseclib 3.0
+### phpseclib 1.0
 
-* Refactoring of defined constants with variable values
-* Exceptions
-* phpseclib.phar
-
-### phpseclib 4.0
-
-* Component-based Architecture
-* Multiple composer packages (e.g. BigInteger)
+Version 1.0 is a long term support (LTS) release providing PHP4 compatibility.
