@@ -15,3 +15,5 @@ In alphabetical order:
 * [pydio](https://github.com/pydio/pydio-core/tree/master/core/src/plugins/access.sftp_psl) File Management Software
 * [TYPO3](http://typo3.org/extensions/repository/view/phpseclib) Content management system
 * ...
+
+VersionEye provides a [list of composer packages depending on phpseclib](https://www.versioneye.com/php/phpseclib:phpseclib/references).
