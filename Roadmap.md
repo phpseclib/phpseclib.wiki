@@ -5,6 +5,7 @@
 
 ### phpseclib 3.0
 
+* More refactoring of defined constants into class constants (true constants)
 * Refactoring of defined constants with variable values
 * Exceptions
 * phpseclib.phar
@@ -19,7 +20,7 @@ Version 2.0 is a major release providing meta features such as PSR-4 autoloading
  * Removal of manual includes ✓
  * One class per file ✓
 * Refactoring of function files into classes ✓
-* Refactoring of defined constants into class constants (only true constants) ✓
+* Some refactoring of defined constants into class constants (only true constants) ✓
 * Removal of side-effects from class files ✓
 * Removal of full license text from source code files ✓
 * Removal of the `phpseclib_resolve_include_path` function ✓
