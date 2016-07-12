@@ -2,7 +2,9 @@
 
 ### Compression Support
 
-SSH2 [supports zlib (LZ77) compression](https://tools.ietf.org/html/rfc4253#page-9), however, phpseclib does not. This poses a problem because some servers [force compression](http://www.frostjedi.com/phpbb3/viewtopic.php?p=392302#p392302). Complicating this is the fact that PHP's bindings [are insufficient](https://groups.google.com/d/msg/comp.security.ssh/F4Q5hES3e-I/T98hx62BF8AJ) so this would likely need to be pure-PHP.
+SSH2 [supports zlib (LZ77) compression](https://tools.ietf.org/html/rfc4253#page-9), however, phpseclib does not. This poses a problem because some servers [force compression](http://www.frostjedi.com/phpbb3/viewtopic.php?p=392302#p392302). Complicating this is the fact that PHP's bindings [are insufficient](https://groups.google.com/d/msg/comp.security.ssh/F4Q5hES3e-I/T98hx62BF8AJ) so this would likely need to be pure-PHP. Even the [compression filters](http://php.net/manual/en/filters.compression.php) [are insufficient](http://stackoverflow.com/questions/38320509/php-compression-filters-and-gzcompress-not-returning-the-same-result).
+
+Also, of note, most SSH servers these days, support [zlib@openssh.com](http://www.chiark.greenend.org.uk/~sgtatham/putty/wishlist/zlib-openssh.html) and not [zlib](https://tools.ietf.org/html/rfc4253#section-6.2). zlib support can be turned on by adding `Compression yes` to `/etc/ssh/sshd_config`.
 
 ### xterm terminal emulation support in File_ANSI
 
